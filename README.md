@@ -53,7 +53,7 @@ A sample `vpc.yaml` CloudFormation template is available under `templates` folde
 Steps to trigger the workflow:
 1. Edit the `e2e-test.yaml` file and make sure to update/modify the inputs provided from line #13 to line #26.
 2. Make sure to pass the right AWS Account ID and region as Inputs.
-3. `s3BucketName` at line #20 should be updated (refer prerequisites)
+3. `s3BucketName` at line #20 is set to a placeholder value (`amzn-s3-demo-service-catalog-bucket`). Replace it with the name of your own S3 bucket (see [Prerequisites](#prerequisites)).
 4. Validate the `LaunchConstraintRole` and `PrincipalArn` values, update as necessary 
 5. Update `filename` if you have updated or modified anything as described in the [setup](#setup) section above
 6. As this `e2e-test.yaml` file has the "trigger" as `push`, the main workflow will trigger as soon as you push the changes to this file.
