@@ -64,7 +64,7 @@ on:
         required: true
         type: string
       filename:
-        description: The name of the CloudFormation template containing resources for which ServiceCatalog Portfolio needs to be created (e.g: vpc.yaml)
+        description: The name of the CloudFormation template containing resources for which ServiceCatalog Portfolio needs to be created (e.g. vpc.yaml)
         required: true
         type: string
         
